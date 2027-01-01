@@ -29,7 +29,8 @@ Automação industrial para fabricantes de máquinas: projeto de painéis elétr
 - Pós-graduação em Engenharia de Redes Industriais (2026)
 - Pós-graduação em Ciência de Dados
 - MBA em Gestão de Projetos
-- Pós-graduação em Engenharia de Climatização
+- Pós-graduação em Engenharia de Climatização (2024)
+- Pós-graduação em Engenharia de Segurança do Trabalho (2023)
 
 ## Estudos e pesquisa
 
