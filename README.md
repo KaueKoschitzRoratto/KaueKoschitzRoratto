@@ -40,4 +40,4 @@ Os repositórios públicos deste perfil reúnem material de estudo e pesquisa. O
 
 ## Contato
 
-contato@roratto.com.br · [LinkedIn](https://www.linkedin.com/in/kauekoschitzroratto/)
+kaue@roratto.com.br · [LinkedIn](https://www.linkedin.com/in/kauekoschitzroratto/)
