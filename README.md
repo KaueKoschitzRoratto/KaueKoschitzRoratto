@@ -1,16 +1,42 @@
-## Hi there 👋
+# Kauê Koschitz Roratto
 
-<!--
-**KaueKoschitzRoratto/KaueKoschitzRoratto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Engenheiro Eletricista e de Segurança do Trabalho · Roratto Soluções · Chapecó/SC**
 
-Here are some ideas to get you started:
+Automação industrial para fabricantes de máquinas: projeto de painéis elétricos, software de controle e supervisão, ARTs e laudos NR-10/NR-12.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experiência
+
+- 25 anos em projetos de painéis industriais
+- 12 anos em programação de CLP e SCADA
+
+## Plataformas
+
+| Área | Ferramentas |
+| --- | --- |
+| Controle | CODESYS, TwinCAT, Machine Expert |
+| Supervisão | WEG WES, Elipse, BluePlant |
+
+## Certificações e parcerias
+
+- Beckhoff Certified Developer
+- WEG Digital Solution Provider
+- Phoenix Contact System Integrator
+- HIWIN Mectrol
+- Altus Integra
+
+## Formação complementar
+
+- Pós-graduação em Engenharia de Redes Industriais (2026)
+- Pós-graduação em Ciência de Dados
+- MBA em Gestão de Projetos
+- Em curso: Engenharia de Climatização
+
+## Estudos e pesquisa
+
+Os repositórios públicos deste perfil reúnem material de estudo e pesquisa. Os desenvolvimentos comerciais são mantidos em repositórios privados.
+
+- [Padrões de projeto em IEC 61131-3](https://github.com/KaueKoschitzRoratto/estudo-padroes-iec61131): Strategy, State e Observer em texto estruturado, verificados em simulação no CODESYS
+
+## Contato
+
+contato@roratto.com.br · [LinkedIn](https://www.linkedin.com/in/kauekoschitzroratto/)
