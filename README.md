@@ -6,7 +6,8 @@ Automação industrial para fabricantes de máquinas: projeto de painéis elétr
 
 ## Experiência
 
-- 25 anos em projetos de painéis industriais
+- 25 anos em tecnologia e automação
+- Mais de 20 anos em projetos de painéis industriais
 - 12 anos em programação de CLP e SCADA
 
 ## Plataformas
